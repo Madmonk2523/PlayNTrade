@@ -208,13 +208,22 @@ body {
 
 .glitch {
     font-size: 3rem;
-    color: var(--neon-green);
+    color: #ffffff;
     text-shadow: 
-        0 0 10px var(--neon-green),
-        0 0 20px var(--neon-green);
+        0 0 10px var(--neon-pink),
+        0 0 20px var(--neon-pink),
+        0 0 30px var(--neon-pink),
+        0 0 40px var(--neon-blue),
+        2px 2px 4px rgba(0, 0, 0, 0.8),
+        -1px -1px 0 var(--neon-blue),
+        1px -1px 0 var(--neon-pink),
+        -1px 1px 0 var(--neon-green),
+        1px 1px 0 var(--neon-yellow);
     margin-bottom: 20px;
     animation: glitch 3s infinite;
     position: relative;
+    font-weight: bold;
+    letter-spacing: 0.1em;
 }
 
 @keyframes glitch {
