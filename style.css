@@ -538,9 +538,34 @@ body {
 }
 
 /* Responsive Design */
+@media (max-width: 1024px) {
+    .container {
+        padding: 0 30px;
+    }
+    
+    .hero {
+        padding: 60px 0;
+    }
+    
+    .about-section,
+    .reviews-section,
+    .location-section {
+        padding: 60px 0;
+    }
+}
+
 @media (max-width: 768px) {
     .logo-text {
         font-size: 2rem;
+        text-shadow: 
+            0 0 8px var(--neon-pink),
+            0 0 15px var(--neon-pink),
+            0 0 20px var(--neon-pink),
+            2px 2px 0px var(--neon-blue);
+    }
+
+    .tagline {
+        font-size: 0.6rem;
     }
 
     .glitch {
@@ -549,36 +574,348 @@ body {
 
     .section-title {
         font-size: 1.5rem;
+        margin-bottom: 40px;
     }
 
     .location-grid {
         grid-template-columns: 1fr;
     }
 
+    .hero {
+        padding: 50px 0;
+    }
+
     .hero-box {
         padding: 30px 20px;
     }
 
+    .hero-subtitle {
+        font-size: 0.7rem;
+    }
+
     .button-group {
         flex-direction: column;
+        gap: 15px;
     }
 
     .pixel-button {
         width: 100%;
+        padding: 18px 30px;
+        font-size: 0.8rem;
+    }
+
+    .about-grid {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 20px;
+    }
+
+    .about-card {
+        padding: 25px;
+    }
+
+    .about-card h3 {
+        font-size: 0.8rem;
+    }
+
+    .about-card p {
+        font-size: 0.55rem;
+        line-height: 1.6;
+    }
+
+    .reviews-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .review-card {
+        padding: 25px;
+    }
+
+    .review-text {
+        font-size: 0.5rem;
+        line-height: 1.7;
+    }
+
+    .map-container {
+        height: 400px;
+    }
+
+    .info-box {
+        padding: 20px;
+    }
+
+    .info-box h3 {
+        font-size: 0.8rem;
+    }
+
+    .info-box p {
+        font-size: 0.65rem;
+    }
+
+    .hours-list li {
+        font-size: 0.55rem;
+    }
+
+    .about-section,
+    .reviews-section,
+    .location-section {
+        padding: 50px 0;
+    }
+
+    .sprite {
+        font-size: 1.5rem;
     }
 }
 
 @media (max-width: 480px) {
+    body {
+        font-size: 14px;
+    }
+
+    .container {
+        padding: 0 15px;
+    }
+
+    .header {
+        padding: 20px 0;
+    }
+
     .logo-text {
-        font-size: 1.5rem;
+        font-size: 1.3rem;
+        text-shadow: 
+            0 0 5px var(--neon-pink),
+            0 0 10px var(--neon-pink),
+            0 0 15px var(--neon-pink),
+            2px 2px 0px var(--neon-blue);
     }
 
     .tagline {
+        font-size: 0.45rem;
+        letter-spacing: 1px;
+        margin-top: 10px;
+    }
+
+    .hero {
+        padding: 30px 0;
+    }
+
+    .hero-box {
+        padding: 25px 15px;
+        border-width: 3px;
+    }
+
+    .hero-box::before,
+    .hero-box::after {
+        font-size: 1.5rem;
+        top: -30px;
+    }
+
+    .hero-box::after {
+        bottom: -30px;
+    }
+
+    .glitch {
+        font-size: 1.5rem;
+        margin-bottom: 15px;
+    }
+
+    .hero-subtitle {
+        font-size: 0.6rem;
+        margin-bottom: 25px;
+    }
+
+    .pixel-button {
+        padding: 15px 25px;
+        font-size: 0.65rem;
+        border-width: 3px;
+    }
+
+    .section-title {
+        font-size: 1.2rem;
+        margin-bottom: 30px;
+    }
+
+    .title-bracket {
+        margin: 0 10px;
+    }
+
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .about-card {
+        padding: 20px;
+        border-width: 2px;
+    }
+
+    .card-icon {
+        font-size: 2.5rem;
+        margin-bottom: 15px;
+    }
+
+    .about-card h3 {
+        font-size: 0.7rem;
+        margin-bottom: 12px;
+    }
+
+    .about-card p {
         font-size: 0.5rem;
+        line-height: 1.6;
+    }
+
+    .reviews-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .review-card {
+        padding: 20px;
+        border-width: 2px;
+    }
+
+    .stars {
+        font-size: 1rem;
+        margin-bottom: 12px;
+    }
+
+    .review-text {
+        font-size: 0.45rem;
+        line-height: 1.6;
+        margin-bottom: 15px;
+    }
+
+    .reviewer {
+        font-size: 0.5rem;
+    }
+
+    .about-section,
+    .reviews-section,
+    .location-section {
+        padding: 40px 0;
+    }
+
+    .location-info {
+        gap: 20px;
+    }
+
+    .info-box {
+        padding: 18px;
+        border-width: 2px;
+    }
+
+    .info-box h3 {
+        font-size: 0.7rem;
+        margin-bottom: 12px;
+    }
+
+    .info-box p {
+        font-size: 0.55rem;
+        line-height: 1.6;
+    }
+
+    .hours-list li {
+        font-size: 0.5rem;
+        padding: 6px 0;
+    }
+
+    .map-container {
+        height: 300px;
+        border-width: 3px;
+    }
+
+    .footer {
+        padding: 30px 0;
+        border-top-width: 3px;
+    }
+
+    .footer-logo {
+        font-size: 1.2rem;
+        margin-bottom: 8px;
+    }
+
+    .footer-text {
+        font-size: 0.5rem;
+        margin-bottom: 15px;
+    }
+
+    .footer-copy {
+        font-size: 0.45rem;
+    }
+
+    .sprite {
+        display: none;
+    }
+
+    /* Better touch targets for mobile */
+    a, button {
+        min-height: 44px;
+        min-width: 44px;
+    }
+
+    /* Reduce animations on mobile for performance */
+    .scanlines {
+        opacity: 0.3;
+    }
+}
+
+/* Extra small devices */
+@media (max-width: 360px) {
+    .logo-text {
+        font-size: 1.1rem;
+    }
+
+    .tagline {
+        font-size: 0.4rem;
+    }
+
+    .glitch {
+        font-size: 1.2rem;
+    }
+
+    .section-title {
+        font-size: 1rem;
+    }
+
+    .about-card,
+    .review-card,
+    .info-box {
+        padding: 15px;
+    }
+
+    .pixel-button {
+        font-size: 0.6rem;
+        padding: 12px 20px;
+    }
+}
+
+/* Landscape mode for mobile */
+@media (max-width: 768px) and (orientation: landscape) {
+    .hero {
+        padding: 40px 0;
+    }
+
+    .hero-box {
+        padding: 25px 30px;
+    }
+
+    .glitch {
+        font-size: 1.8rem;
     }
 
     .about-grid,
     .reviews-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Tablet specific adjustments */
+@media (min-width: 481px) and (max-width: 768px) {
+    .about-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .reviews-grid {
+        grid-template-columns: repeat(2, 1fr);
     }
 }
